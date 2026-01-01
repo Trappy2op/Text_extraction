@@ -1,0 +1,14 @@
+[
+    {
+        "employee_id": "01",
+        "name": "Abhideep Bodriya",
+        "company": "CORE EHS",
+        "designation": "CSE EHS Trainer"
+    },
+    {
+        "employee_id": "02",
+        "name": "Vinod Kumar T Reddy",
+        "company": "CORE EHS",
+        "designation": "CSE EHS Trainer"
+    }
+]

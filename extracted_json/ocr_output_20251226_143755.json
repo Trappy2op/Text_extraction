@@ -1,0 +1,80 @@
+[
+    {
+        "employee_id": "1175941",
+        "name": "Jireesh Kumar",
+        "company": "Core EHS",
+        "designation": "Safety Engineer"
+    },
+    {
+        "employee_id": "1139864",
+        "name": "Abhishek Shukla",
+        "company": "Core EHS",
+        "designation": "Safety Engg."
+    },
+    {
+        "employee_id": "1155902",
+        "name": "Jagdish Kumar Rai",
+        "company": "Core EHS",
+        "designation": "Scaffold/Slip Expert"
+    },
+    {
+        "employee_id": "1122634",
+        "name": "Rajesh Raman",
+        "company": "Core EHS",
+        "designation": "Safety Expert"
+    },
+    {
+        "employee_id": "1169163",
+        "name": "Sonu Kumar",
+        "company": "Core EHS",
+        "designation": "Safety Engg."
+    },
+    {
+        "employee_id": "1172274",
+        "name": "Deepak Kumar Tiwary",
+        "company": "Core EHS",
+        "designation": "EHS"
+    },
+    {
+        "employee_id": "1172120",
+        "name": "Satyendra Nath Yadav",
+        "company": "Core EHS",
+        "designation": "Environment Expert"
+    },
+    {
+        "employee_id": "1186289",
+        "name": "Vivek Kumar",
+        "company": "Core EHS",
+        "designation": "EHS W&H"
+    },
+    {
+        "employee_id": "1150184",
+        "name": "Imran A.S",
+        "company": "Core EHS",
+        "designation": "Expert"
+    },
+    {
+        "employee_id": "1123716",
+        "name": "Chandra Gupta",
+        "company": "Core EHS",
+        "designation": "Safety Ex. Chandra"
+    },
+    {
+        "employee_id": "121172",
+        "name": "RISHAL KUMAR",
+        "company": "Core EHS",
+        "designation": "Control Supervisor"
+    },
+    {
+        "employee_id": "1150865",
+        "name": "Sonu Alam",
+        "company": "Core EHS",
+        "designation": "Safety Engg."
+    },
+    {
+        "employee_id": "114472",
+        "name": "Tanmay",
+        "company": "Core EHS",
+        "designation": "S. Safety Engg."
+    }
+]

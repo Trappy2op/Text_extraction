@@ -1,0 +1,58 @@
+[
+    {
+        "employee_id": "013495",
+        "name": "Rajesh Kumar",
+        "company": "NTPC",
+        "designation": "Engg. (E2)",
+        "signature": ""
+    },
+    {
+        "employee_id": "013499",
+        "name": "Santosh Kumar",
+        "company": "NTPC",
+        "designation": "Dy. Mgr.",
+        "signature": ""
+    },
+    {
+        "employee_id": "013526",
+        "name": "Kuldeep Shrivastava",
+        "company": "NTPC",
+        "designation": "Dy. Mgr.",
+        "signature": ""
+    },
+    {
+        "employee_id": "013528",
+        "name": "Poon Singh Bisht",
+        "company": "NTPC",
+        "designation": "Dy. Mgr.",
+        "signature": ""
+    },
+    {
+        "employee_id": "013510",
+        "name": "Ankit Rayhwanshi",
+        "company": "NTPC",
+        "designation": "Dy. Mgr.",
+        "signature": ""
+    },
+    {
+        "employee_id": "013510",
+        "name": "Rajeev Nayak",
+        "company": "NTPC",
+        "designation": "Dy. Mgr.",
+        "signature": ""
+    },
+    {
+        "employee_id": "013511",
+        "name": "Girurade Lal",
+        "company": "NTPC",
+        "designation": "",
+        "signature": ""
+    },
+    {
+        "employee_id": "013473",
+        "name": "Amit Yadav",
+        "company": "NTPC",
+        "designation": "AM",
+        "signature": ""
+    }
+]

@@ -1,0 +1,58 @@
+[
+    {
+        "Employee ID": "013495",
+        "Name": "Rajesh Kumar",
+        "Company": "NTPC",
+        "Designation": "Engg.",
+        "Signature": "(Signature)"
+    },
+    {
+        "Employee ID": "013499",
+        "Name": "Santosh Kumar",
+        "Company": "NTPC",
+        "Designation": "Engg.(EE)",
+        "Signature": "(Signature)"
+    },
+    {
+        "Employee ID": "013526",
+        "Name": "Kamlesh Shrivastava",
+        "Company": "NTPC",
+        "Designation": "Dy.Mgr.",
+        "Signature": "(Signature)"
+    },
+    {
+        "Employee ID": "013528",
+        "Name": "Prem Singh Bist",
+        "Company": "NTPC",
+        "Designation": "Dy.Mgr.",
+        "Signature": "(Signature)"
+    },
+    {
+        "Employee ID": "013530",
+        "Name": "Ankit Rayhanwanshi",
+        "Company": "NTPC",
+        "Designation": "Dy.Mgr.",
+        "Signature": "(Signature)"
+    },
+    {
+        "Employee ID": "013530",
+        "Name": "Rajeev Narayan Porey",
+        "Company": "NTPC",
+        "Designation": "Dy.Mgr.",
+        "Signature": "(Signature)"
+    },
+    {
+        "Employee ID": "013511",
+        "Name": "Girupai Lal",
+        "Company": "NTPC",
+        "Designation": "Dy.Mgr.",
+        "Signature": "(Signature)"
+    },
+    {
+        "Employee ID": "013473",
+        "Name": "Amit Yadav",
+        "Company": "NTPC",
+        "Designation": "AM",
+        "Signature": "(Signature)"
+    }
+]

@@ -1,0 +1,58 @@
+[
+    {
+        "Employee ID": "013495",
+        "Name": "Rajesh Kumar",
+        "Company": "NTPC",
+        "Designation": "Engg.(E2)",
+        "Signature": null
+    },
+    {
+        "Employee ID": "013499",
+        "Name": "Santosh Kumar",
+        "Company": "NTPC",
+        "Designation": "Dy.Mgr.",
+        "Signature": null
+    },
+    {
+        "Employee ID": "013526",
+        "Name": "Ravindra Sharma",
+        "Company": "NTPC",
+        "Designation": "Dy.Mgr.",
+        "Signature": null
+    },
+    {
+        "Employee ID": "013528",
+        "Name": "Poon Singh Bisht",
+        "Company": "NTPC",
+        "Designation": "Dy.Mgr.",
+        "Signature": null
+    },
+    {
+        "Employee ID": "013510",
+        "Name": "Ankit Rajhans",
+        "Company": "NTPC",
+        "Designation": "Dy.Mgr.",
+        "Signature": null
+    },
+    {
+        "Employee ID": "013510",
+        "Name": "Rajeev Nayak",
+        "Company": "NTPC",
+        "Designation": "Dy.Mgr.",
+        "Signature": null
+    },
+    {
+        "Employee ID": "013511",
+        "Name": "Girisha Lal",
+        "Company": "NTPC",
+        "Designation": null,
+        "Signature": null
+    },
+    {
+        "Employee ID": "013473",
+        "Name": "Amit Yadav",
+        "Company": "NTPC",
+        "Designation": "AM",
+        "Signature": null
+    }
+]
